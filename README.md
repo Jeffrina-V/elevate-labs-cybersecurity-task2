@@ -18,6 +18,7 @@ firewall configuration, antivirus protection, and system hardening practices.
 - Windows Defender
 - Windows Firewall
 - Task Manager
+- Linux Ubuntu 
 
 ## Task Summary:
 In this task, I explored Windows security features such as:
